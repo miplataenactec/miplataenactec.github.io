@@ -7,7 +7,7 @@ Raíz del dominio de GitHub Pages de Mi Plata. Existe por una sola razón:
 
 | Ruta | Contenido |
 |---|---|
-| `/app-ads.txt` | Vendedor autorizado de AdMob (`pub-9966881807535283`) |
+| `/app-ads.txt` | Vendedor autorizado de AdMob (`pub-7847462557300559`) |
 | `/` | Redirige a la política de privacidad |
 
 El "Sitio web" de la ficha de Play debe ser exactamente
